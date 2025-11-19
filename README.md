@@ -1,0 +1,1 @@
+BrickByVisionary final multi-page static site. Replace images if needed. Deploy on GitHub Pages (branch: main, folder: root).
